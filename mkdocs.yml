@@ -1,10 +1,15 @@
-site_name: Mi primer nodo de Bitcoin
-site_description: Guía paso a paso para instalar tu primer nodo de Bitcoin (pruned) en Windows
+site_name: Bitcoin & Blockchain — Guías
+site_description: Guías y artículos sobre Bitcoin, nodos y blockchain, por Federico Weber
 site_author: Federico Weber
-site_url: https://sfweber.github.io/mi-primer-nodo-bitcoin/
-repo_url: https://github.com/sfweber/mi-primer-nodo-bitcoin
-repo_name: sfweber/mi-primer-nodo-bitcoin
-copyright: "© Federico Weber — CC-BY-4.0 · Publicado originalmente en Club de Nodos (SEED Latam)"
+site_url: https://sfweber.github.io/bitcoin-blockchain/
+repo_url: https://github.com/sfweber/bitcoin-blockchain
+repo_name: sfweber/bitcoin-blockchain
+copyright: "© Federico Weber — CC-BY-4.0"
+
+nav:
+  - Inicio: index.md
+  - Bitcoin:
+    - Mi primer nodo (pruned): bitcoin/mi-primer-nodo.md
 
 theme:
   name: material
