@@ -1,0 +1,57 @@
+site_name: Mi primer nodo de Bitcoin
+site_description: Guía paso a paso para instalar tu primer nodo de Bitcoin (pruned) en Windows
+site_author: Federico Weber
+site_url: https://sfweber.github.io/mi-primer-nodo-bitcoin/
+repo_url: https://github.com/sfweber/mi-primer-nodo-bitcoin
+repo_name: sfweber/mi-primer-nodo-bitcoin
+copyright: "© Federico Weber — CC-BY-4.0 · Publicado originalmente en Club de Nodos (SEED Latam)"
+
+theme:
+  name: material
+  language: es
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+  features:
+    - navigation.top
+    - navigation.instant
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      lang: es
+  - glightbox
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
